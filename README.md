@@ -1,109 +1,211 @@
-# Blinkit Grocery Sales Analysis
+# 🛒 Blinkit Grocery Sales Analysis
 
-## Project Overview
-This project analyzes Blinkit grocery sales data using Python, SQL, Power BI, and Machine Learning. It focuses on understanding sales performance, outlet characteristics, product categories, and predictive modeling.
+### End-to-End Data Analytics & Machine Learning Project
 
-## Business Objectives
-- Analyze overall sales performance.
-- Identify high-performing product categories.
-- Compare outlet types, sizes, and location tiers.
-- Build an interactive Power BI dashboard.
-- Experiment with machine learning models to predict sales.
+An end-to-end data analytics project focused on analyzing grocery sales data to identify business insights, understand product and outlet performance, and explore sales prediction using Machine Learning.
 
-## Tools & Technologies
-- Python
-- Pandas, NumPy, Matplotlib, Seaborn
-- MySQL
-- Power BI
-- Scikit-learn
-- Google Colab
+---
 
-## Dataset
-- Total records: 8,523
-- Total columns: 12
-- Target variable for ML: Sales
+## 📌 Project Overview
 
-## Project Workflow
+This project analyzes Blinkit grocery sales data containing 8,500+ records to understand sales performance, product characteristics, customer ratings, and outlet-level business trends.
 
-### 1. Python – Data Cleaning & Exploratory Data Analysis
-- Handled missing values.
-- Standardized item fat content categories.
-- Checked duplicate records.
-- Performed exploratory data analysis.
-- Analyzed sales by item type, outlet type, outlet size, and location tier.
+The project combines Python, SQL, Power BI, and Machine Learning to demonstrate the complete data analytics workflow, from data cleaning and exploratory analysis to dashboard development and predictive modeling.
 
-### 2. SQL – Data Analysis
-Performed analytical queries using MySQL, including:
-- Overall sales KPIs
-- Sales by item type and outlet type
-- Sales contribution percentages
-- Outlet rankings using window functions
-- Sales classification using CASE statements
-- Sales analysis by visibility and establishment year
+## 🎯 Business Objectives
 
-### 3. Power BI – Interactive Dashboard
-Created a dashboard containing:
-- Total Sales
-- Average Sales
-- Total Records
-- Average Rating
-- Distinct Item Identifiers
-- Sales by item type
-- Sales by outlet type
-- Sales by location tier
-- Sales by outlet size
-- Sales by establishment year
-- Interactive slicers
+- Analyze overall grocery sales performance.
+- Identify top-performing item categories.
+- Understand the impact of outlet characteristics on sales.
+- Analyze product ratings and item visibility.
+- Compare sales across outlet types, sizes, and locations.
+- Develop machine learning models to explore sales prediction.
 
-### 4. Machine Learning – Sales Prediction
-Developed and evaluated:
-- Linear Regression
-- Random Forest Regressor
+## 🛠️ Tools & Technologies
 
-Evaluation metrics:
-- Mean Absolute Error (MAE)
-- Root Mean Squared Error (RMSE)
-- R² Score
+| Tool | Purpose |
+|---|---|
+| Python | Data cleaning and exploratory data analysis |
+| Pandas & NumPy | Data manipulation |
+| Matplotlib & Seaborn | Data visualization |
+| SQL / MySQL | Business queries and data analysis |
+| Power BI | Interactive dashboard development |
+| DAX | Measures and KPI calculations |
+| Scikit-learn | Machine Learning |
+| Excel | Data inspection and validation |
+| Git & GitHub | Version control and project documentation |
 
-#### Model Evaluation Results
-
-| Validation Method | MAE | RMSE | R² |
-|---|---:|---:|---:|
-| Random Train-Test Split – Linear Regression | 1.4147 | 4.1790 | 0.9956 |
-| Unseen Item Identifier Split – Linear Regression | 52.2096 | 61.6928 | -0.0022 |
-| Random Train-Test Split – Random Forest | 16.7530 | 22.8308 | 0.8684 |
-
-**Important finding:** The random split produced an unusually high Linear Regression score. When evaluated on unseen item identifiers, performance dropped substantially. This indicates that the model does not currently demonstrate reliable generalization to unseen products.
-
-## Key Business Insights
-- Total sales: 1,201,681.49
-- Total records: 8,523
-- Average sales: 140.99
-- Supermarket Type1 contributed approximately 65.54% of total sales.
-- Fruits and Vegetables recorded the highest total sales by item type.
-- Medium-sized outlets recorded the highest total sales by outlet size.
-
-## Project Structure
+## 📂 Project Structure
 
 ```text
-blinkit_analysis/
+blinkit-grocery-sales-analysis/
 │
 ├── Dataset/
+│   ├── BlinkIT-Grocery-Data.csv
+│   └── Blinkit_Cleaned_Data.csv
+│
 ├── Python/
+│   └── Blinkit_Sales_Analysis.ipynb
+│
 ├── SQL/
+│   └── blinkit_analysis.sql
+│
 ├── PowerBI/
+│   └── blinkit_sales_analysis_dashboard.pbix
+│
 ├── ML/
+│   ├── Blinkit_Model_Evaluation.csv
+│   └── Blinkit_Sales_Prediction.ipynb
+│
+├── .gitignore
 └── README.md
 ```
 
-## Project Status
-- [x] Python Data Cleaning & EDA
-- [x] SQL Analysis
-- [x] Power BI Dashboard
-- [x] Machine Learning Experiments
-- [x] Model Evaluation
-- [ ] GitHub Publication
+## 🔍 Project Workflow
 
-## Author
-Sowmya Katikam
+### 1. Data Cleaning & Preparation
+- Imported the raw grocery sales dataset.
+- Inspected data types and missing values.
+- Handled missing values.
+- Standardized inconsistent categorical values.
+- Converted numerical columns into appropriate data types.
+- Prepared the cleaned dataset for analysis.
 
+### 2. Exploratory Data Analysis (Python)
+- Analyzed sales distribution.
+- Explored item categories and fat content.
+- Examined outlet-level sales performance.
+- Studied correlations between numerical variables.
+- Created visualizations to identify business trends.
+
+### 3. SQL Analysis
+Used SQL queries to explore the dataset and answer business questions, including:
+- What are the top-performing item categories?
+- Which outlet types generate higher sales?
+- How does outlet size affect sales?
+- What is the sales distribution across locations?
+- Which products contribute significantly to revenue?
+
+### 4. Power BI Dashboard
+
+Developed an interactive Power BI dashboard to monitor important business metrics.
+
+**Key Performance Indicators:**
+- Total Sales
+- Average Sales
+- Items Sold
+- Average Rating
+- Sales Growth Percentage
+
+**Dashboard Analysis:**
+- Sales by Item Type
+- Sales by Fat Content
+- Sales by Outlet Type
+- Sales by Outlet Size
+- Sales by Outlet Location
+- Outlet Establishment Trends
+
+### 5. Machine Learning
+
+Developed a machine learning workflow to explore grocery sales prediction.
+
+**Models explored:**
+- Linear Regression
+- Random Forest Regression
+
+**Activities:**
+- Model training and evaluation.
+- Prediction on unseen item data.
+- Model performance comparison.
+- Evaluation results exported to CSV.
+
+## 📊 Key Business Insights
+
+The project explores the following business areas:
+
+- Product category performance and revenue contribution.
+- Differences in sales across outlet locations and sizes.
+- Relationship between product characteristics and sales.
+- Outlet establishment trends.
+- Sales patterns that can support business decision-making.
+
+*Refer to the analysis notebooks and Power BI dashboard for detailed findings.*
+
+## 🚀 How to Run This Project
+
+**Prerequisites:**
+- Python 3.x
+- Jupyter Notebook or Google Colab
+- MySQL Workbench
+- Microsoft Power BI Desktop
+
+**Step 1: Clone the repository**
+
+```bash
+git clone https://github.com/sasi677/blinkit-grocery-sales-analysis.git
+```
+
+**Step 2: Navigate to the project folder**
+
+```bash
+cd blinkit-grocery-sales-analysis
+```
+
+**Step 3: Install Python libraries**
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+```
+
+**Step 4: Explore the notebooks**
+
+Open the Python and ML notebooks using Jupyter Notebook or Google Colab.
+
+**Step 5: Run SQL queries**
+
+Import the cleaned dataset into MySQL and execute the queries available in the SQL folder.
+
+**Step 6: Open the Power BI dashboard**
+
+Open `PowerBI/blinkit_sales_analysis_dashboard.pbix` using Power BI Desktop.
+
+## 📁 Dataset
+
+The project uses a Blinkit grocery sales dataset containing information about:
+
+- Item identifiers
+- Item types
+- Item fat content
+- Item visibility
+- Item weight
+- Sales
+- Ratings
+- Outlet size
+- Outlet location
+- Outlet type
+- Outlet establishment year
+
+## 💡 Skills Demonstrated
+
+- Data Cleaning
+- Exploratory Data Analysis
+- SQL Querying
+- Data Visualization
+- Power BI Dashboard Development
+- DAX Measures
+- Business Intelligence
+- Machine Learning
+- Regression Analysis
+- Data Interpretation
+
+## 👩‍💻 Author
+
+**Sowmya Katikam**
+
+Aspiring Data Analyst | Python | SQL | Power BI | Excel | Machine Learning
+
+GitHub: [sasi677](https://github.com/sasi677)
+
+---
+
+⭐ If you find this project useful, consider giving this repository a star!
