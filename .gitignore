@@ -26,3 +26,4 @@ Thumbs.db
 # Large trained model files (keep locally)
 *.pkl
 Dataset/*.csv
+ML/*.pkl
